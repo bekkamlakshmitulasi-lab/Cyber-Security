@@ -1,0 +1,5 @@
+{
+  "name": "Vanguard-AI Defense Threat Hunter",
+  "description": "An advanced AI-driven cyber threat detection and proactive hunting platform for defense networks, featuring MITRE ATT&CK mapping and explainable AI alerts.",
+  "requestFramePermissions": []
+}
